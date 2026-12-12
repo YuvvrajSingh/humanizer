@@ -1,6 +1,18 @@
 # Changelog
 
-## Unreleased
+## 4.1.0
+
+Fork of [blader/humanizer](https://github.com/blader/humanizer) built on upstream's unreleased changes (informal-text protection, "the part" in §4, duplicate-pattern validation, and the El Attar et al. citation) with five active writing-craft principles:
+
+- Added a **Priority and craft** order in `SKILL.md`: factual fidelity first (never invent facts, actors, experiences, opinions, or reactions), then voice and intent, then AI-tell removal (§1 to §26), then a conditional clarity and compression pass (runs on rewrite targets or when the user asks to tighten).
+- Defined **rewrite target** explicitly so clean human prose and informal text are not over-edited.
+- **Writing is thinking:** When simplifying a sentence exposes fuzzy logic or forces a choice between two meanings, Humanizer flags it instead of papering over it (Pasted mode lists unclear claims alongside surviving tells; File mode reports them separately without editing notes into the file; Embedded mode keeps ambiguous wording as written with no notes).
+- **Earned compression (§3) and optional curiosity loops (§4):** Keeps short, dense lines that make a specific falsifiable claim or reflect the writer's deliberate voice; lets essays, posts, or headlines open with a real question or tension already in the draft (using its own wording and passing §2 to §4), while keeping replies (§26), reference docs, instructions, and legal prose answer-first.
+- **Active voice, honest tone, and plain words (§11, §16, §18, Voice):** Favors subject-first active voice when the actor is known without inventing actors; adds corporate jargon (`utilize`, `leverage`, `facilitate`) to §18 while keeping technical or legal terms of art; preserves honest, relationship-building tone in personal writing while respecting honest product requests.
+- Reverted the 4.0.0 rule that allowed adding outside facts or writer reactions, and updated `SKILL.md` examples (§1, §3, §4, §11, §12, §14, §17, §25, §26) and the README example so none add unsupported details. Trimmed the redundant third example from §13 and widened the frontmatter description to include wordiness and jargon.
+- Updated `README.md`, `agents/openai.yaml`, `.github/ISSUE_TEMPLATE/config.yml`, and package manifests for `YuvvrajSingh/humanizer` while crediting upstream `blader/humanizer`.
+
+### Included from upstream unreleased
 
 - Tightened `SKILL.md` and `README.md` for clarity, concision, and readability. Reworded four "After" examples (§6, §13, §15, §25) so they read naturally and avoid stock academic phrasing.
 - Added "the part" as a stand-in to §4: "the hard part is X" stages X, and "the part that doesn't" or "the part worth sharing" points at something the text never names (#338).

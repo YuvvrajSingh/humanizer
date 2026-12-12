@@ -1,8 +1,8 @@
-blank_issues_enabled: false
+blank_issues_enabled: true
 contact_links:
   - name: Questions, ideas, and thanks
-    url: https://github.com/blader/humanizer/discussions
-    about: Ask how to use Humanizer, share results, or say thanks.
+    url: https://github.com/YuvvrajSingh/humanizer/issues
+    about: Ask how to use this Humanizer fork, share results, or suggest improvements.
   - name: AI detectors still flag the output
-    url: https://github.com/blader/humanizer#humanizer
+    url: https://github.com/YuvvrajSingh/humanizer#humanizer
     about: Getting past AI detectors is not a goal. Humanizer edits for human readers.

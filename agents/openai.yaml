@@ -1,4 +1,4 @@
 interface:
   display_name: "Humanizer"
-  short_description: "Make AI-written text sound like the writer"
+  short_description: "Remove AI tells and sharpen prose without changing facts"
   default_prompt: "Use $humanizer to rewrite this text in my voice without changing its facts."
